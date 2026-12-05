@@ -1,5 +1,5 @@
 {
-  "name": "Onyx v4 Enterprise AI Search",
+  "name": "Onyx Enterprise AI Search",
   "description": "Ask questions across Slack, Drive, Confluence and more with self-hosted AI.",
   "category": "AI/ML",
   "tags": [
@@ -713,5 +713,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Onyx v4 Enterprise AI Search"
 }
